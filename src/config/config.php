@@ -1,4 +1,5 @@
 <?php
+
 // Définir les constantes de connexion à la BDD et fournir un helper getPDO()
 
 define('DB_DSN', 'mysql:host=127.0.0.1;dbname=cubic_market;charset=utf8');
